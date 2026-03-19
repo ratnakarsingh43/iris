@@ -59,7 +59,7 @@ iris-classification/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/iris.git
+git clone https://github.com/ratnakarsingh43/iris.git
 cd iris
 ```
 
@@ -82,6 +82,7 @@ jupyter notebook iris.ipynb
 ## 📈 Sample Results
 
 All five models achieve **96–100% test accuracy** on this dataset. Petal length and petal width are the most discriminative features (as confirmed by Random Forest importances).
+SVM returned greatest accuracy at 96.67%
 
 ---
 
